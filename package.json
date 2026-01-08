@@ -1,0 +1,11 @@
+{
+  "name": "netwise",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch backend/src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
